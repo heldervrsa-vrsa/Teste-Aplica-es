@@ -1,0 +1,5 @@
+{
+  "name": "Controle de Gastos Diários",
+  "description": "Uma aplicação de finanças pessoais para controlar os gastos diários, otimizada para uso em dispositivos móveis como o iPhone.",
+  "requestFramePermissions": []
+}
